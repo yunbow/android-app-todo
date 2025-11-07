@@ -1,0 +1,84 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# ART/Dalvik VM files
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+build/
+# For Android Studio 3+
+.gradle/
+local.properties
+
+# Log files
+*.log
+
+# Android Studio Navigation editor temp files
+.navigation/
+
+# Android Studio captures folder
+captures/
+
+# IntelliJ IDEA
+*.iml
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries
+.idea/libraries
+.idea/caches
+.idea/modules.xml
+.idea/navEditor.xml
+.idea/.name
+.idea/shelf/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services (e.g. API keys)
+google-services.json
+
+# Firebase
+.crashlytics/
+.crashlytics-build.properties
+fabric.properties
+
+# NDK
+obj/
+
+# Android Profiling
+*.hprof
+
+# Gradle Wrapper
+gradle-app.setting
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# JetBrains IDE settings (optional)
+.idea/
+
+# Jetpack Compose compiler cache
+*.kotlin_module
+
+# Build cache
+.gradle/
+build/
